@@ -1,0 +1,11 @@
+C:\Users\Monserrath\Desktop\UMG\QUINTO SEMESTRE\PROGRAMACIÓN III\TAREAS\ProyectoMetadatos\ProyectoMetadatos\bin\Debug\ProyectoMetadatos.exe.config
+C:\Users\Monserrath\Desktop\UMG\QUINTO SEMESTRE\PROGRAMACIÓN III\TAREAS\ProyectoMetadatos\ProyectoMetadatos\bin\Debug\ProyectoMetadatos.exe
+C:\Users\Monserrath\Desktop\UMG\QUINTO SEMESTRE\PROGRAMACIÓN III\TAREAS\ProyectoMetadatos\ProyectoMetadatos\bin\Debug\ProyectoMetadatos.pdb
+C:\Users\Monserrath\Desktop\UMG\QUINTO SEMESTRE\PROGRAMACIÓN III\TAREAS\ProyectoMetadatos\ProyectoMetadatos\obj\Debug\ProyectoMetadatos.csproj.AssemblyReference.cache
+C:\Users\Monserrath\Desktop\UMG\QUINTO SEMESTRE\PROGRAMACIÓN III\TAREAS\ProyectoMetadatos\ProyectoMetadatos\obj\Debug\ProyectoMetadatos.Form1.resources
+C:\Users\Monserrath\Desktop\UMG\QUINTO SEMESTRE\PROGRAMACIÓN III\TAREAS\ProyectoMetadatos\ProyectoMetadatos\obj\Debug\ProyectoMetadatos.Properties.Resources.resources
+C:\Users\Monserrath\Desktop\UMG\QUINTO SEMESTRE\PROGRAMACIÓN III\TAREAS\ProyectoMetadatos\ProyectoMetadatos\obj\Debug\ProyectoMetadatos.csproj.GenerateResource.cache
+C:\Users\Monserrath\Desktop\UMG\QUINTO SEMESTRE\PROGRAMACIÓN III\TAREAS\ProyectoMetadatos\ProyectoMetadatos\obj\Debug\ProyectoMetadatos.csproj.CoreCompileInputs.cache
+C:\Users\Monserrath\Desktop\UMG\QUINTO SEMESTRE\PROGRAMACIÓN III\TAREAS\ProyectoMetadatos\ProyectoMetadatos\obj\Debug\ProyectoMetadatos.exe
+C:\Users\Monserrath\Desktop\UMG\QUINTO SEMESTRE\PROGRAMACIÓN III\TAREAS\ProyectoMetadatos\ProyectoMetadatos\obj\Debug\ProyectoMetadatos.pdb
+C:\Users\Monserrath\Desktop\UMG\QUINTO SEMESTRE\PROGRAMACIÓN III\TAREAS\ProyectoMetadatos\ProyectoMetadatos\obj\Debug\ProyectoMetadatos.exe.config
